@@ -1,0 +1,1 @@
+(denote-completion :fetcher github :repo "protesilaos/denote-completion")
